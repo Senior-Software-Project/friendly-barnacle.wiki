@@ -23,6 +23,6 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
       - `npm install`
    1. Check enforced code style:
       1. List styling errors:
-         - `npm run checkStyle` or `npx eslint . --ext .js,.jsx,.ts,.tsx`
+         - `npm run checkStyle` or `npx eslint . --ext .js`
       1. Fix styling errors with eslint. Lists remaining errors you need to fix manually:
-         - `npm run fixStyle` or `npx eslint --fix . --ext .js,.jsx,.ts,.tsx`
+         - `npm run fixStyle` or `npx eslint --fix . --ext .js`
