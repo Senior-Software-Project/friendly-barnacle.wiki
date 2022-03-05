@@ -1,3 +1,5 @@
+Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-barnacle/wiki)
+
 ## How To:
 #### 1. To update your local and remote branch with latest commits from main.
 ***
