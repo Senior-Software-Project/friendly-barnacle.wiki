@@ -26,3 +26,9 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
          - `npm run checkStyle` or `npx eslint . --ext .js`
       1. Fix styling errors with eslint. Lists remaining errors you need to fix manually:
          - `npm run fixStyle` or `npx eslint --fix . --ext .js`
+   1. Check that your branch passes tests.
+      1. Generate a basic test report:
+         - `npm run testFinal`
+      1. Run tests with every change in src files:
+         - `npm run test`
+       
