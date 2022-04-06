@@ -16,6 +16,8 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
        * If error triggers, then:
           * On Linux & MacOS: `export NODE_OPTIONS=--openssl-legacy-provider`
           * On Windows: `set NODE_OPTIONS=--openssl-legacy-provider`
+1. Configure eslint:
+   * `npm init @eslint/config`
 
 ## Addition Documentation
 * [Expo CLI](https://docs.expo.dev/workflow/expo-cli/)
