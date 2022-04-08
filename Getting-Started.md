@@ -28,7 +28,7 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
             * Set `JAVA_HOME` to the path of your JDK installation.   
          * `SDK location not found.`   
             * Set `ANDROID_SDK_ROOT` to the path of your Android SDK, found at:   
-            * Android Studio -> SDK Manager -> Appearance & Behavior -> System Settings -> Android SDK -> Android SDK Location:   
+               * Android Studio -> SDK Manager -> Appearance & Behavior -> System Settings -> Android SDK -> Android SDK Location:   
          * `Failed to construct transformer:  Error: error:0308010C:digital envelope routines::unsupported`   
             * On Linux & MacOS: `export NODE_OPTIONS=--openssl-legacy-provider` 
             * On Windows: `set NODE_OPTIONS=--openssl-legacy-provider`
