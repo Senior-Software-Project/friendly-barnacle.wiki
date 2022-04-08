@@ -9,7 +9,6 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
 1. Change directory to the project.
 1. Install project environment:
    * `npm install`   
-   * `npm install jest-sonar-reporter`
 1. Verify installation by:
    * `npm run testFinal` 
    * <del><code>expo start -w</code></del>
