@@ -38,7 +38,7 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
             * Set `ANDROID_SDK_ROOT` to the path of your Android SDK, found at:   
             * Android Studio -> SDK Manager -> Appearance & Behavior -> System Settings -> Android SDK -> Android SDK Location:   
          * `Failed to construct transformer:  Error: error:0308010C:digital envelope routines::unsupported`   
-            * Try setting 'NODE_OPTIONS=--openssl-legacy-provider'
+            * Try setting `NODE_OPTIONS=--openssl-legacy-provider`
       </details>
 
 1. Configure eslint:
