@@ -12,14 +12,7 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
    * `npm install jest-sonar-reporter`
 1. Verify installation by:
    * `npm run testFinal` 
-     
-   * <details><summary><del><code>expo start -w</code></del></summary>
-      
-      * If error triggers, then: 
-          * On Linux & MacOS: `export NODE_OPTIONS=--openssl-legacy-provider` 
-          * On Windows: `set NODE_OPTIONS=--openssl-legacy-provider`
-   </details>
-
+   * <del><code>expo start -w</code></del>
    * `expo run:android`   
       * <details><summary>Errors & Fixes:</summary>   
 
@@ -38,7 +31,8 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
             * Set `ANDROID_SDK_ROOT` to the path of your Android SDK, found at:   
             * Android Studio -> SDK Manager -> Appearance & Behavior -> System Settings -> Android SDK -> Android SDK Location:   
          * `Failed to construct transformer:  Error: error:0308010C:digital envelope routines::unsupported`   
-            * Try setting `NODE_OPTIONS=--openssl-legacy-provider`
+            * On Linux & MacOS: `export NODE_OPTIONS=--openssl-legacy-provider` 
+            * On Windows: `set NODE_OPTIONS=--openssl-legacy-provider`
       </details>
 
 1. Configure eslint:
