@@ -24,11 +24,14 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
             1. Add the Android SDK path to your system path if required, such as on Linux   
                * `adb --version` should output version from a system or IDE terminal.   
             1. Launch an emulator from the Device Manager and wait for the Android OS to boot to a home screen.   
+
          * `ERROR: JAVA_HOME is set to an invalid directory:`   
             * Set `JAVA_HOME` to the path of your JDK installation.   
+
          * `SDK location not found.`   
             * Set `ANDROID_SDK_ROOT` to the path of your Android SDK, found at:   
-               * Android Studio -> SDK Manager -> Appearance & Behavior -> System Settings -> Android SDK -> Android SDK Location:   
+               * Android Studio -> SDK Manager -> Appearance & Behavior -> System Settings -> Android SDK -> Android SDK Location:
+   
          * `Failed to construct transformer:  Error: error:0308010C:digital envelope routines::unsupported`   
             * On Linux & MacOS: `export NODE_OPTIONS=--openssl-legacy-provider` 
             * On Windows: `set NODE_OPTIONS=--openssl-legacy-provider`
