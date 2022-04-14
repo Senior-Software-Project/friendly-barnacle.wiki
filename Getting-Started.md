@@ -28,7 +28,7 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
          * `ERROR: JAVA_HOME is set to an invalid directory:`   
             * Set `JAVA_HOME` to the path of your JDK installation.   
          * `spawn /path/to/project/android/gradlew EACCES`
-            * Set gradlew file access to -rwxr-xr-x: `chmod 755 anddroid/gradlew` 
+            * Set gradlew file access to -rwxr-xr-x: `chmod 755 android/gradlew` 
          * `SDK location not found.`   
             * Set `ANDROID_SDK_ROOT` to the path of your Android SDK, found at:   
                * Android Studio -> SDK Manager -> Appearance & Behavior -> System Settings -> Android SDK -> Android SDK Location:
