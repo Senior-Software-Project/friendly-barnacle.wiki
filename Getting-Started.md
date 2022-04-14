@@ -8,7 +8,8 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
    * `npm install -g expo-cli`   
 1. Change directory to the project.
 1. Install project environment:
-   * `npm install`   
+   * `npm install`  
+   * `npm install --peer-legacy-deps` 
 1. Verify installation by:
    * `npm run testFinal` 
    * <del><code>expo start -w</code></del>
