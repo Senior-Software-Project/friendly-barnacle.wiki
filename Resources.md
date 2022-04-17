@@ -112,3 +112,5 @@ Back to [Contents Table](https://github.com/Senior-Software-Project/friendly-bar
       * writingDirection
       * zIndex
    </details>   
+* [Android APK Deployment](https://docs.expo.dev/classic/building-standalone-apps/)   
+  * `expo build:android -t apk`
